@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Đề thực hành</title>
+</head>
+<body>
+
+<form>
+	<lable for="gioitinh">Giới tính:  </lable> <lable for="gt1">Nam</lable>
+	<input type="radio" id="gt1" name="gioitinh" value="Nam">
+    <lable for="gt2">Nữ</lable>
+    <input type="radio" id="gt2" name="gioitinh" value="Nữ">
+</form>
+<form>
+	<fieldset>
+	<table>
+	<tr><h2>Thông tin món ăn</h2></tr>
+	<tr><td><label for="ten">Tên món ăn</label></td>
+	<td><input id="ten" type="text" name="monan"></td></tr>
+	<tr><td><label for="gia">Đơn giá</label></td>
+	<td><input id="gia" type="text" name="dongia"></td></tr>
+	<tr><td><label for="sl">Số lượng</label></td>
+	<td><input id="sl" type="text" name="soluong"></td></tr>
+</table></fieldset>
+<form>
+	<fieldset>
+		<h2>Đăng kí môn thi tốt nghiệp</h2>
+		<div>
+		<label for="tenn">Họ và tên: </label>
+		<input id="tenn" type="text" name="tenn"> <br><br>
+		<label for="cccd">CCCD: </label>
+		<input id="cccd" type="number" name="cccd"> <br><br>
+		<label for="ns">Ngày sinh: </label>
+		<input id="ns" type="date" name="ns">
+		</div> <br>
+		<div><lable for="gioitinh">Giới tính:  </lable>
+			<input type="radio" id="gt1" name="gioitinh" value="Nam">
+				<lable for="gt1">Nam</lable>
+				<input type="radio" id="gt2" name="gioitinh" value="Nữ">
+				<lable for="gt2">  Nữ</lable>
+    	</div><br>
+		<div><label for="mon">Môn thi: </label>
+			<input type="checkbox" id="toan" name="toan" value="Toán">
+			<lable for="toan">Toán</lable>
+    		
+			<input id="van" type="checkbox" name="anh">
+			<lable for="van">Văn</lable>
+				
+			<input id="anh" type="checkbox" name="anh">
+			<lable for="anh">Anh</lable></div><br>
+		
+		
+		<div><select id="th" name="th">
+			<label for="th">Tổ hợp: </label>
+			<option value="khtn">Khoa học tự nhiên</option>
+			<option value="khxh">Khoa học xã hội</option>
+			<option value="ttnt">Thể thao nghệ thuật</option>
+			<option value="thcn">Tin học công nghệ</option></select></div><br>
+		
+		<input type="submit" value="Gửi thông tin"> 
+	</table>
+</fieldset></form>
+</body>
+</html>
